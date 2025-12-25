@@ -1,0 +1,7 @@
+{
+  "name": "Aura AI: Custom Intelligence",
+  "description": "An advanced, non-templated AI assistant powered by Gemini 3 with deep reasoning capabilities and a futuristic interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
